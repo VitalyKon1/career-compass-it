@@ -1,0 +1,7 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: ./backend/Dockerfile.ml
+    environment:
+      ENABLE_ML_RECOMMENDER: "true"

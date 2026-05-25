@@ -1,0 +1,9 @@
+-r requirements.txt
+
+# Optional only: not installed by the demo Docker image.
+# CPU-only PyTorch wheel: keep CUDA/NVIDIA/Triton packages out of the ML image.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.12.0+cpu
+sentence-transformers>=5.5.0
+# The persisted KNN payload was created with this version.
+scikit-learn==1.6.1
